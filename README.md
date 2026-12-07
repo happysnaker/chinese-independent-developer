@@ -114,9 +114,6 @@ CC0 1.0 Universal — 随意使用，无需署名。
 ## 🌟 推荐阅读
 
 - [如何用 GitHub 找到远程工作](https://github.com/happysnaker/Resume)
-- [系统设计面试 Checklist](https://github.com/happysnaker/system-design-checklist)
-- [后端工程师 Checklist](https://github.com/happysnaker/backend-engineer-checklist)
-- [GitHub Profile 包装指南](https://github.com/happysnaker/github-profile-checklist)
 
 ---
 
@@ -159,10 +156,3 @@ CC0 1.0 Universal — 随意使用，无需署名。
 - **Reddit** — r/SideProject, r/SaaS
 - **Product Hunt** — 英文产品的重要渠道
 - **Twitter/X** — 建立个人品牌
-
-## 🔗 相关资源
-
-- [GitHub Profile Checklist](https://github.com/happysnaker/github-profile-checklist) — 免费开源的 GitHub 包装清单
-- [System Design Checklist](https://github.com/happysnaker/system-design-checklist) — 系统设计面试清单
-- [Production Readiness Checklist](https://github.com/happysnaker/production-readiness-checklist) — 生产环境上线清单
-- [Backend Engineer Checklist](https://github.com/happysnaker/backend-engineer-checklist) — 后端工程师自查清单
