@@ -35,6 +35,7 @@ This is a curated list in public maintenance, not the current flagship engineeri
 | 项目 | 描述 | 月收入 | 技术栈 |
 |------|------|--------|--------|
 | [WeweOpen](https://github.com/weweopen) | 网页版微信管理工具 | 未知 | React |
+| [BotsTest](https://botstest.com/) | 机器人与具身智能资源目录，可查找机型、规格来源和学习资源，公开浏览并有可选付费收录 | 未公开 | Django |
 | [LobeChat](https://github.com/lobehub/lobe-chat) | 开源 ChatGPT 客户端 | Sponsorship | TypeScript |
 | [ChatGPT-Next-Web](https://github.com/Yidadaa/ChatGPT-Next-Web) | 一键部署 ChatGPT Web | 80K+ stars | TypeScript |
 
