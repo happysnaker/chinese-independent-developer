@@ -53,6 +53,7 @@ This is a curated list in public maintenance, not the current flagship engineeri
 | [ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) | ChatGPT 快捷指令 |
 | [OpenAI Translator](https://github.com/openai-translator/openai-translator) | 浏览器翻译插件 |
 | [ChatBox](https://github.com/Bin-Huang/chatbox) | 桌面端 ChatGPT 客户端 |
+| [帧灵 FrameSprite](https://cn.framesprite.com/) | 2D 游戏 AI 序列帧与精灵图工具（[官网](https://www.framesprite.com/)），提供免登录浏览器端精灵图切片/打包、2D 瓦片地图与规格计算器等免费工具及 30 个免费 AI 额度 |
 
 ## 浏览器插件
 
