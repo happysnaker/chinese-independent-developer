@@ -37,6 +37,7 @@ This is a curated list in public maintenance, not the current flagship engineeri
 | [WeweOpen](https://github.com/weweopen) | 网页版微信管理工具 | 未知 | React |
 | [LobeChat](https://github.com/lobehub/lobe-chat) | 开源 ChatGPT 客户端 | Sponsorship | TypeScript |
 | [ChatGPT-Next-Web](https://github.com/Yidadaa/ChatGPT-Next-Web) | 一键部署 ChatGPT Web | 80K+ stars | TypeScript |
+| [跨境汇选 RealCNY](https://realcny.com) | 海外收款汇率与手续费计算器，拆解隐形汇损算清真实到手人民币 | 未知 | Web |
 
 ## 开源项目变现
 
