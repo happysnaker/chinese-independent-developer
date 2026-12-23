@@ -37,6 +37,7 @@ This is a curated list in public maintenance, not the current flagship engineeri
 | [WeweOpen](https://github.com/weweopen) | 网页版微信管理工具 | 未知 | React |
 | [LobeChat](https://github.com/lobehub/lobe-chat) | 开源 ChatGPT 客户端 | Sponsorship | TypeScript |
 | [ChatGPT-Next-Web](https://github.com/Yidadaa/ChatGPT-Next-Web) | 一键部署 ChatGPT Web | 80K+ stars | TypeScript |
+| [Wonderlings](https://i18n.koudaiclick.com/) | 中英双语抓宠页游，画中画小窗里能投球，进化后原宠仍可出战。免费删档内测，开发和美术有 AI 辅助 | 未披露 | TypeScript / HTML5 |
 
 ## 开源项目变现
 
