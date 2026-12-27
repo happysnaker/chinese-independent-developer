@@ -74,6 +74,7 @@ This is a curated list in public maintenance, not the current flagship engineeri
 - [电鸭社区](https://eleduck.com/) — 远程工作社区
 - [Indie Hackers](https://www.indiehackers.com/) — 独立开发者社区（英文）
 - [W2Solo](https://w2solo.com/) — 独立开发者社区
+- [中文出海周刊](https://worthit.cv/weekly/) — 追踪中国 AI 产品出海的 600+ 条已核实条目数据库，分类/搜索/来源齐全，约每 2 小时更新，免费订阅
 
 ---
 
